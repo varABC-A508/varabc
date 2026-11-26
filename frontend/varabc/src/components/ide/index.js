@@ -22,7 +22,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { setIsPlayerTurn } from "../../redux/Reducer/ideReducers";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBK1bjRO-tmrOEzfiyZQy3vSck5wi3Qjg4",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "varabc-d313b.firebaseapp.com",
   databaseURL:
     "https://varabc-d313b-default-rtdb.asia-southeast1.firebasedatabase.app",

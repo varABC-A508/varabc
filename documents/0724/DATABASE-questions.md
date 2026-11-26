@@ -6,7 +6,7 @@
 
 USER : master
 
-password: 12345678 
+password: (삭제됨)
 
 ## Questions
 
